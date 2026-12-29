@@ -1,6 +1,6 @@
 # Era Draft 82-0
 
-I’m [endfr1](https://github.com/endfr1), and I built Era Draft as a free, open-source basketball game inspired by **82-0**. Can you build a starting five from different decades and go undefeated?
+Pick a starting five from different decades and see how they play over 82 games. I built this free basketball game around a question from **82-0**: can you go undefeated?
 
 **[Play Era Draft on your phone or computer](https://endfr1.github.io/era-draft-82-0/)**
 
